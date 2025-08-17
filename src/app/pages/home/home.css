@@ -1,0 +1,11 @@
+.hero {
+  text-align: center;
+  padding-top: 20px;
+
+  color: rgb(41, 38, 38);
+  border-radius: 6px;
+}
+.carousel-inner img {
+    height: 600px;        
+    width: auto; 
+} 
